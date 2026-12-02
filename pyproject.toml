@@ -23,7 +23,7 @@ dependencies = [
     "sqlglot==30.33.0",
     "uvicorn[standard]==0.54.0",
     "google-genai==2.34.0",
-    "google-auth==2.62.2",
+    "google-auth==2.63.1",
     "google-api-core==2.44.0",
 ]
 
