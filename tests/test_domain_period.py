@@ -4,7 +4,6 @@ from datetime import date
 
 import pytest
 
-import ga4_sql_analyst.domain as domain
 from ga4_sql_analyst.domain import DATASET_END, DATASET_START, period_bounds, resolve_period
 from ga4_sql_analyst.models import Period
 
@@ -61,7 +60,7 @@ def test_period_never_leaves_dataset() -> None:
 
 
 def test_period_entirely_before_dataset_is_none(monkeypatch: pytest.MonkeyPatch) -> None:
-    monkeypatch.setattr(domain, "DATASET_START", date(2021, 1, 1))
+    monkeypatch.setattr("ga4_sql_analyst.domain.DATASET_START", date(2021, 1, 1))
     assert resolve_period("último trimestre") is None
 
 
