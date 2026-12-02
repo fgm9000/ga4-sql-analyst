@@ -4,6 +4,11 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    groups:
+      pydantic-ai:
+        patterns:
+          - "pydantic-ai*"
+          - "pydantic-evals*"
 
   - package-ecosystem: "github-actions"
     directory: "/"
