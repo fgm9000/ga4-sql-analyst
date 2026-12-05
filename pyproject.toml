@@ -14,7 +14,7 @@ dependencies = [
     "google-cloud-bigquery==3.47.0",
     "httpx2==2.16.2",
     "httpx==0.29.0",
-    "pandas==3.1.1",
+    "pandas==3.1.2",
     "pyarrow==26.0.1",
     "pydantic==2.14.3",
     "pydantic-ai-slim[google]==2.77.0",
